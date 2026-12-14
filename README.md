@@ -1,2 +1,3 @@
 # test_repo
-testing repository for teaching
+This is my testing repository for teaching Manipulation and visualisation in R
+
